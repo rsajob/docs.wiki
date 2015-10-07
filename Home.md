@@ -9,7 +9,7 @@
 * [Подключение adb через WiFi](https://github.com/rsajob/docs/wiki/Подключение-adb-через-WiFi)
 
 ### Semver
-* [O версионировании](https://github.com/rsajob/docs/wiki/%D0%9E-%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B8-(Semver,-SNAPSHOT-%D0%B8-%D1%82.%D0%B4.))
+* [О Версионировании (Semver, SNAPSHOT и т.д.)](https://github.com/rsajob/docs/wiki/%D0%9E-%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B8-(Semver,-SNAPSHOT-%D0%B8-%D1%82.%D0%B4.))
 
 ### Gradle
 * [Изучение](https://github.com/rsajob/docs/wiki/Gradle---ссылки-по-мере-изучения)
