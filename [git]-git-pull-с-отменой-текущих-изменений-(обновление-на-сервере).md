@@ -8,3 +8,4 @@ git reset --hard origin/master
 git reset --hard origin/your_branch
 ```
 
+подробнее на [stackowerflow](http://stackoverflow.com/questions/1125968/force-git-to-overwrite-local-files-on-pull)
