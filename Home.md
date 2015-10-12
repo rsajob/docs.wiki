@@ -8,15 +8,15 @@
 * [Тестирование в Android](https://github.com/rsajob/docs/wiki/Тестирование-Android)
 * [Подключение adb через WiFi](https://github.com/rsajob/docs/wiki/Подключение-adb-через-WiFi)
 
-### Semver
-* [О Версионировании (Semver, SNAPSHOT и т.д.)](https://github.com/rsajob/docs/wiki/%D0%9E-%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B8-(Semver,-SNAPSHOT-%D0%B8-%D1%82.%D0%B4.))
-
 ### Gradle
 * [Изучение](https://github.com/rsajob/docs/wiki/Gradle---ссылки-по-мере-изучения)
 
+### PHP Composer
+* [Composer — советы и хитрости](http://freelancer.dn.ua/blog/composer-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%8B-%D0%B8-%D1%85%D0%B8%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B8/)
+* [О Версионировании (Semver, SNAPSHOT и т.д.)](https://github.com/rsajob/docs/wiki/%D0%9E-%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B8-(Semver,-SNAPSHOT-%D0%B8-%D1%82.%D0%B4.))
+* [Версии composer, git теги и ветки](https://github.com/rsajob/docs/wiki/%5Bcomposer%5D-Версии-composer,-git-теги-и-ветки)
 
 ### Современная PHP разработка
-* [Composer — советы и хитрости](http://freelancer.dn.ua/blog/composer-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%8B-%D0%B8-%D1%85%D0%B8%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B8/)
 * [Русская документация по Twig](http://x-twig.ru/)
 * [Front end сборка Grunt, Bower, Npm](https://github.com/rsajob/docs/wiki/Front-end-сборка---Grunt,-Bower,-Npm)
 
