@@ -19,3 +19,23 @@ v1.1  | 1.1.x-dev
 ```
 
 Если имя ветки в `git` не похоже на версию, например ветка  `master`, то composer добавляет префикс `dev-` в начало имени ветки, получится `dev-master`. Префикс 'dev-' зарезервирован в composer. 
+
+### Теги в Git
+
+Сделать тег версию в гит например так:
+```
+git tag 1.0.0
+```
+
+Запушить теги в удалённый репозиторий:
+```
+git push --tags
+```
+
+Удалить/прерименовать теги (на [stackoverflow](http://stackoverflow.com/questions/5195859/push-a-tag-to-a-remote-repository-using-git)):
+```
+git tag new old
+git tag -d old
+git push origin :refs/tags/old
+git push --tags
+```
