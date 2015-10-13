@@ -1,4 +1,4 @@
-Информаиция из статьи [Understand Composer Versions](http://qpleple.com/understand-composer-versions/)
+Информация из статьи [Understand Composer Versions](http://qpleple.com/understand-composer-versions/)
 
 ### Версии Composer из тегов git
 
