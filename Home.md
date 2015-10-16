@@ -22,6 +22,7 @@
 
 ### MongoDb
 * [Шпаргалка по MongoDB](https://github.com/rsajob/docs/wiki/%5BMongoDB%5D-%D0%A8%D0%BF%D0%B0%D1%80%D0%B3%D0%B0%D0%BB%D0%BA%D0%B0-%D0%BF%D0%BE-MongoDB)
+* [Мониторинг и администрирование mongodb](https://github.com/rsajob/docs/wiki/Мониторинг-mongodb)
 
 ### Git
 * [Работа с ветками](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Работа-с-ветками)
