@@ -1,3 +1,10 @@
+На русском [тут](http://funix.ru/bazy-dannyx/mongodb-nastrojka-upravlenie-i-ispolzovanie-servisa-bekap-dannyx.html)
+
+Посмотреть процесс
+```
+ps auxww | grep mongod | grep -v grep
+```
+
 ```
 /etc/init.d/mongod stop
 /etc/init.d/mongod start
@@ -21,4 +28,9 @@ tcp        0      0 127.0.0.1:27017             0.0.0.0:*                   LIST
 ```
 mongostat
 mongotop
+```
+
+```
+mongo
+> db.serverStatus()
 ```
