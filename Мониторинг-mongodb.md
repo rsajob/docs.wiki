@@ -9,7 +9,7 @@
 ```
 > netstat -tulpen | grep 017 # 017 for both port 27017 and 28017
 tcp        0      0 127.0.0.1:27017             0.0.0.0:*                   LISTEN      495        146930     31562/mongod
-kill 31562
+> kill 31562
 ```
 
 Лог лежит тут
