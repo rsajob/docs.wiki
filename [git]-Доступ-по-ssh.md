@@ -64,9 +64,8 @@ git remote set-url origin git@myname.github.com:myname/repo.git
 ```
 
 Мега [статья на Хабре](http://habrahabr.ru/post/122445/) про ssh
-Также об этом можно почитать [тут](http://www.springloops.com/blog/git-config-for-mutiply-ssh-keys/)
+Также об этом можно почитать [тут](http://www.springloops.com/blog/git-config-for-mutiply-ssh-keys/) и особенно вот [тут](https://www.opennet.ru/base/sec/ssh_pubkey_auth.txt.html)
 
 Ещё полезно знать
 
 Подсказка всем, кто будет редактировать ssh_config и использовать IdentityFile: ssh-agent может (и часто так и поступает) перегружать тот ключ, что указан в ssh_config. Чтобы этого не случилось, используйте IdentitiesOnly. Пару часов однажды убил пытаясь настроить подключение к двум хостам с разными ключами.
-
