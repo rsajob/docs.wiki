@@ -54,3 +54,11 @@ sudo /etc/init.d/crond reload
 ```
 При создании сайта вызывается скрипт `/usr/sbin/addcron`, он как раз создает cron-файл при создании файла и прописывает его куды надо.
 
+### Расположение файла crontab
+
+* Mac OS X - `/usr/lib/cron/tabs/` (user cron location `/usr/lib/cron/tabs/vivek`)
+* FreeBSD/OpenBSD/NetBSD - `/var/cron/tabs/` (user cron location `/var/cron/tabs/vivek`)
+* CentOS/Red Hat/RHEL/Fedora/Scientific Linux - `/var/spool/cron/` (user cron location `/var/spool/cron/vivek`)
+* Debian / Ubuntu Linux - `/var/spool/cron/crontabs/` (user cron location `/var/spool/cron/crontabs/vivek`)
+* HP-UX Unix - `/var/spool/cron/crontabs/` (user cron location `/var/spool/cron/crontabs/vivek`)
+* IBM AIX Unix - `/var/spool/cron/` (user cron location `/var/spool/cron/vivek`)
