@@ -1,6 +1,6 @@
 ### Статьи:
 
-* (Action-Domain-Responder — доработка MVC под задачи веба)(http://habrahabr.ru/post/260769/)
+* [Action-Domain-Responder — доработка MVC под задачи веба](http://habrahabr.ru/post/260769/)
 
 Основные фреймворки которые явно реализуют паттерн ADR:
 
