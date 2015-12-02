@@ -5,7 +5,7 @@
 Основные фреймворки которые явно реализуют паттерн ADR:
 
 * [Aura](http://auraphp.com/)
-* [Spark](http://spark.readthedocs.org/en/latest/) и его [реализация](https://github.com/sparkphp/adr)
+* [Spark](http://spark.readthedocs.org/en/latest/) и его [реализация](https://github.com/sparkphp/adr) - довольно таки правильная и общая реализация паттерна. 
 
 ## Примеры сипользования ADR
 
