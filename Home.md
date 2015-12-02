@@ -19,6 +19,7 @@
 ### Современная PHP разработка
 * [Русская документация по Twig](http://x-twig.ru/)
 * [Front end сборка Grunt, Bower, Npm](https://github.com/rsajob/docs/wiki/Front-end-сборка---Grunt,-Bower,-Npm)
+* [Паттерн Action-Domsin-Responder](https://github.com/rsajob/docs/wiki/Action-Domsin-Responder)
 
 ### MongoDb
 * [Шпаргалка по MongoDB](https://github.com/rsajob/docs/wiki/%5BMongoDB%5D-%D0%A8%D0%BF%D0%B0%D1%80%D0%B3%D0%B0%D0%BB%D0%BA%D0%B0-%D0%BF%D0%BE-MongoDB)
