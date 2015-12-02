@@ -1,4 +1,4 @@
-### Статьи:
+## Статьи:
 
 * [Action-Domain-Responder — доработка MVC под задачи веба](http://habrahabr.ru/post/260769/)
 
@@ -11,7 +11,7 @@
 
 * [pmjones/adr](https://github.com/pmjones/adr)
 
-### Реализации Payload
+## Реализации Payload
 
 * [JoeBengalen/Payload](https://github.com/JoeBengalen/Payload)
 Довольно хорошее описание что это и зачем. Минус в том что мало встроенных статусов. 
