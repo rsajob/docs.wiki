@@ -4,17 +4,17 @@
 
 Основные фреймворки которые явно реализуют паттерн ADR:
 
-* (Aura)[http://auraphp.com/]
-* (Spark)[http://spark.readthedocs.org/en/latest/] и его (реализация)[https://github.com/sparkphp/adr]
+* [Aura](http://auraphp.com/)
+* [Spark](http://spark.readthedocs.org/en/latest/) и его [реализация](https://github.com/sparkphp/adr)
 
 ## Примеры сипользования ADR
 
-* (pmjones/adr)[https://github.com/pmjones/adr]
+* [pmjones/adr](https://github.com/pmjones/adr)
 
 ### Реализации Payload
 
-* (JoeBengalen/Payload)[https://github.com/JoeBengalen/Payload]
+* [JoeBengalen/Payload](https://github.com/JoeBengalen/Payload)
 Довольно хорошее описание что это и зачем. Минус в том что мало встроенных статусов. 
-* (auraphp/Aura.Payload_Interface)[https://github.com/auraphp/Aura.Payload_Interface] и (auraphp/Aura.Payload)[https://github.com/auraphp/Aura.Payload]
+* [auraphp/Aura.Payload_Interface](https://github.com/auraphp/Aura.Payload_Interface) и [auraphp/Aura.Payload](https://github.com/auraphp/Aura.Payload)
 Хорошая реализация, большой набор статусов из коробки.
 
