@@ -25,4 +25,6 @@ alternatives --config java7
 java7 -version
 ```
 
+Про alternatives на русском можно почитать [тут](http://centos.name/?page/howto/sun-java)
+
 
