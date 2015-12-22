@@ -27,4 +27,8 @@ java7 -version
 
 Про alternatives на русском можно почитать [тут](http://centos.name/?page/howto/sun-java)
 
-
+#### Узнать где установлена java 
+```
+which java
+$(dirname $(dirname $(readlink -f $(which java))))
+```
