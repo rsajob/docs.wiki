@@ -52,6 +52,7 @@
 * [Раздача файлов в Nginx используя X Accel Redirect](https://github.com/rsajob/docs/wiki/%5Bnginx%5D-Раздача-файлов-в-Nginx-используя-X-Accel-Redirect)
 
 ### Администрирование
+* [Установка Java7 и Java8 на CentOS и alternatives](https://github.com/rsajob/docs/wiki/Установка-Java7-и-Java8-на-CentOS-и-alternatives)
 * [Настройка Mysql](https://github.com/rsajob/docs/wiki/Настройка-Mysql)
 * [Работа с Cron](https://github.com/rsajob/docs/wiki/%5Bcron%5D-Работа-с-Cron)
 * [Шпоргалка по Midnight Commander](https://github.com/rsajob/docs/wiki/Шпоргалка-по-Midnight-Commander)
