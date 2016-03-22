@@ -3,10 +3,10 @@
 ### Android
 * [Отличная подборка статей в одном месте] (http://derevyanko.blogspot.ru/2010/10/android.html)
 * [Упровеление проектом из коммандной строки](/rsajob/docs/wiki/Упровеление-проектом-из-коммандной-строки)
-* [Работа с adb установка и удаление приложений](https://github.com/rsajob/docs/wiki/Работа-с-adb-установка-и-удаление-приложений)
-* [Генерация classes.dex из JAR Файлов](https://github.com/rsajob/docs/wiki/%5BAndroid%5D-%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F-classes.dex-%D0%B8%D0%B7-JAR-%D0%A4%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2)
-* [Тестирование в Android](https://github.com/rsajob/docs/wiki/Тестирование-Android)
-* [Подключение adb через WiFi](https://github.com/rsajob/docs/wiki/Подключение-adb-через-WiFi)
+* [Работа с adb установка и удаление приложений](/rsajob/docs/wiki/Работа-с-adb-установка-и-удаление-приложений)
+* [Генерация classes.dex из JAR Файлов](/rsajob/docs/wiki/rsajob/docs/wiki/%5BAndroid%5D-Генерация-classes.dex-из-JAR-Файлов)
+* [Тестирование в Android](/rsajob/docs/wiki/Тестирование-Android)
+* [Подключение adb через WiFi](/rsajob/docs/wiki/Подключение-adb-через-WiFi)
 
 ### Gradle
 * [Изучение](https://github.com/rsajob/docs/wiki/Gradle---ссылки-по-мере-изучения)
