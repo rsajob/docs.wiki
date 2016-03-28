@@ -28,7 +28,5 @@ $toolkit = lmbToolkit::instance();
 *
 
 
-
-
-Ещё полезно почитать статью [PHP гораздо лучше, чем вы думаете](http://habrahabr.ru/post/147257/) - там про последние фишки в PHP 5.4. Там говорится про какой крутой менеджер зависимостей `Composer`, надо почитать что это и зачем.
-
+* [PHP гораздо лучше, чем вы думаете](http://habrahabr.ru/post/147257/)
+* [5 способов ускорить PhpStorm](https://www.youtube.com/watch?v=aXxPq1MrgK4)
