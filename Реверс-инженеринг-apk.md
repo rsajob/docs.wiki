@@ -3,4 +3,13 @@
 2. В ASTRO есть возможность сделать backup приложения. Оно будет помещено в папку `/sdcard/backups/apps/<appID>`
 3. Скачиваем на компьютер `adb pull /sdcard/backups/apps/<appID>`
 
+Инструменты
+* [Apktool](https://ibotpeaches.github.io/Apktool/install/)
+* [dex2jar](https://github.com/DexPatcher/dex2jar/releases) (исправленный форк для multidex на 19.10.2017)
+* Java Decomppiler [jd-cli](https://github.com/kwart/jd-cmd) или [jd-gui](https://github.com/java-decompiler/jd-gui)
+
+Декомпиляция:
+* `apktool d file.apk` - ресурсы, AndroidManifest.xml, smali
+* `d2j-dex2jar.sh file.apk` - `.class`
+* `java -jar jd-gui.jar file-dex2jar.jar` -> `Menu`->`Save All Sources` -> `file-dex2jar.jar.src.zip`
 
