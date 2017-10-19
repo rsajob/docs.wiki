@@ -7,7 +7,7 @@
 * [Отличная подборка статей в одном месте](http://derevyanko.blogspot.ru/2010/10/android.html)
 * [Упровеление проектом из коммандной строки](/rsajob/docs/wiki/Упровеление-проектом-из-коммандной-строки)
 * [Работа с adb установка и удаление приложений](/rsajob/docs/wiki/Работа-с-adb-установка-и-удаление-приложений)
-* [Генерация classes.dex из JAR Файлов](/rsajob/docs/wiki/rsajob/docs/wiki/%5BAndroid%5D-Генерация-classes.dex-из-JAR-Файлов)
+* [Реверс инженеринг apk](/rsajob/docs/wiki/rsajob/docs/wiki/Реверс-инженеринг-apk)
 * [Тестирование в Android](/rsajob/docs/wiki/Тестирование-Android)
 * [Подключение adb через WiFi](/rsajob/docs/wiki/Подключение-adb-через-WiFi)
 
