@@ -4,7 +4,7 @@ Dokcer - упарвляет контенерами. Это клиент + сер
 
 ### Как устроено на Windows/MacOS
 
-Есть [Docker Toolbox](https://www.docker.com/products/docker-toolbox), в котором есть `docker-machine.exe` - это штука которая поднимает VirtualBox, запускает в ней минимальную linux с предустановленным docker в ней. В общем Docker-сервер на винде запускается запускается в VirtualBox а не локально как в linux. docker-machine предназначена для управления виртуалками.
+Есть [Docker Toolbox](https://www.docker.com/products/docker-toolbox), в котором есть `docker-machine.exe` - это штука которая поднимает VirtualBox, запускает в ней минимальную linux с предустановленным docker в ней. В общем Docker-сервер на винде запускается в VirtualBox а не локально как в linux. docker-machine предназначена для управления виртуалками.
 
 ```
 # Создаёт и запустить новую виртуалку с именем `dev`
