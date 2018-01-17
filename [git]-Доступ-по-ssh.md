@@ -71,12 +71,11 @@ git remote set-url origin git@myname.github.com:myname/repo.git
 Подсказка всем, кто будет редактировать ssh_config и использовать IdentityFile: ssh-agent может (и часто так и поступает) перегружать тот ключ, что указан в ssh_config. Чтобы этого не случилось, используйте IdentitiesOnly. Пару часов однажды убил пытаясь настроить подключение к двум хостам с разными ключами.
 
 #[Подключение по ssh к github.com](https://github.com/SevenPowerX-PHP/StartPHP/blob/master/README.md)
-(Подключение по ssh к github.com)[https://github.com/SevenPowerX-PHP/StartPHP/blob/master/README.md]
 
 Уже не раз сталкивался с проблемой: Невозможно клонировать по ssh c github git проект
 проверяем порт по default обычно 22
 
-запрос: $ ssh -T git@github.com
+ запрос: $ ssh -T git@github.com
 
 ssh: connect to host github.com port 22: Connection timed out
 
