@@ -37,31 +37,64 @@ interface Scope<in C> {
 `ScopeRegistry` - это хранилище объектов
 `context` - это любой объект по которому можно получить соответствующий `ScopeRegistry`
 
-Всё это просто понять если заглянуть в тесты Kodein:
+### Понимание `AutoScope` и `Scope` 
+
+Отличие в том, что AutoScope хранит в себе ссылку на контекст (вернее есть метод его получения `getContext()`) поэтому при `with autoScopedSingleton(scope)` для получения инстенса объекта используется `kodein.instance<>()` а для `with scopedSingleton(scope)` используется фабрика куда надо явно передавать нужный контекст, например `kodein.factory<String, Person>()`. 
+
+Для более лучшего понимания `AutoScope` и `Scope` лучше взглянуть на тесты:
 
 ```kotlin
 
-val myScope = object : Scope<String> {
-    val cache = HashMap<String, ScopeRegistry>()
-    override fun getRegistry(context: String): ScopeRegistry = cache.getOrPut(context) { ScopeRegistry() }
-}
-val kodein = Kodein {
-    bind<Person>() with scopedSingleton(myScope) { Person() }
-}
+    @Test fun test16_1_ScopedSingleton() {
 
-val factory = kodein.factory<String, Person>()
-val one = factory("one")
-val two = factory("two")
-assertSame(one, factory("one"))
-assertNotSame(one, factory("two"))
-assertSame(two, factory("two"))
+        val myScope = object : Scope<String> {
+            val cache = HashMap<String, ScopeRegistry>()
+            override fun getRegistry(context: String): ScopeRegistry = cache.getOrPut(context) { ScopeRegistry() }
+        }
+        val kodein = Kodein {
+            bind<Person>() with scopedSingleton(myScope) { Person() }
+        }
 
-myScope.cache.remove("one")
+        val factory = kodein.factory<String, Person>()
+        val one = factory("one")
+        val two = factory("two")
+        assertSame(one, factory("one"))
+        assertNotSame(one, factory("two"))
+        assertSame(two, factory("two"))
 
-assertNotSame(one, factory("one"))
-assertSame(two, factory("two"))
+        myScope.cache.remove("one")
+
+        assertNotSame(one, factory("one"))
+        assertSame(two, factory("two"))
+    }
+
+    @Test fun test16_2_AutoScopedSingleton() {
+        val myScope = object : AutoScope<Unit> {
+            val registry = ScopeRegistry()
+            override fun getRegistry(context: Unit) = registry
+            override fun getContext() = Unit
+        }
+
+        val kodein = Kodein {
+            bind<Person>() with autoScopedSingleton(myScope) { Person() }
+        }
+
+        val p = kodein.instance<Person>()
+        assertSame(p, kodein.instance<Person>())
+
+        myScope.registry.clear()
+
+        assertNotSame(p, kodein.instance<Person>())
+    }
 
 ```
+
+В Kodein Android используются `autoScopedSingleton`, где контекст - это какой либо android компонент, фрагмент, активити и т.д. что позволяет насувать всяких инстенсов через `bind<>() with autoScopedSingleton(androidActivityScope)`. Получается при `kodein.instance<>()` будет получаться объекты разные например для каждой активити. 
+
+На мой взгляд Kodein-Android уж сильно усложнён и ограничен. 
+
+В связке с MVP (c Moxy) использование Kodein-Android на самом деле пока вообще не понятно зачем.
+В презенторах всё равно не получится использовать android-скоупы. Я думаю нужно сделать чтото типа kodein-moxy где реализовать чтото типа presentorScope, чтобы можно было создавать инстансы для на уровне презентеров.
 
 
 
