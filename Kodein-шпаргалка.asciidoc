@@ -89,9 +89,13 @@ interface Scope<in C> {
 
 ```
 
+### Про Kodein Android
+
 В Kodein Android используются `autoScopedSingleton`, где контекст - это какой либо android компонент, фрагмент, активити и т.д. что позволяет насувать всяких инстенсов через `bind<>() with autoScopedSingleton(androidActivityScope)`. Получается при `kodein.instance<>()` будет получаться объекты разные например для каждой активити. 
 
 На мой взгляд Kodein-Android уж сильно усложнён и ограничен. 
+
+### Про Kodein Android и MVP Moxy
 
 В связке с MVP (c Moxy) использование Kodein-Android на самом деле пока вообще не понятно зачем.
 В презенторах всё равно не получится использовать android-скоупы. Я думаю нужно сделать чтото типа kodein-moxy где реализовать чтото типа presentorScope, чтобы можно было создавать инстансы для на уровне презентеров.
