@@ -11,5 +11,5 @@ val wMode = MeasureSpec.getMode(widthMeasureSpec)
 
 `mode` может быть
  * `AT_MOST` - измерейся, но будь не больше больше `size`
- * `EXACTLY` - я тебе дам точно `size` места
+ * `EXACTLY` - ты будешь занимать точно `size` места, попробуй уместись, если можешь растянись
  * `UNSPECIFIED` - бери сколько надо, не смотри на `size` (обычно `size` = 0)
