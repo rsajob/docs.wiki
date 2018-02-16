@@ -11,6 +11,7 @@
 * [Тестирование в Android](/rsajob/docs/wiki/Тестирование-Android)
 * [Подключение adb через WiFi](/rsajob/docs/wiki/Подключение-adb-через-WiFi)
 * [Kodein-шпаргалка](https://github.com/rsajob/docs/wiki/Kodein-шпаргалка) (30.01.2018)
+* [Понимание onMeasure() и MeasureSpec AT_MOST EXACTLY UNSPECIFIED](https://github.com/rsajob/docs/wiki/android-onMeasure-MeasureSpec) (16.02.2018)
 
 ### Gradle
 * [Изучение](https://github.com/rsajob/docs/wiki/Gradle---ссылки-по-мере-изучения)
