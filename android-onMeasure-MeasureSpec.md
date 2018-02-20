@@ -15,6 +15,6 @@ val wMode = MeasureSpec.getMode(widthMeasureSpec)
  * `UNSPECIFIED` - бери сколько надо, не смотри на `size` (обычно `size` = 0)
 
 Ресурсы:
- * (Работа с ConstraintLayout через XML-разметку)[https://habrahabr.ru/company/touchinstinct/blog/326814/]
- * (Предоставление ресурсов)[https://developer.android.com/guide/topics/resources/providing-resources.html#AlternativeResources]
+ * [Работа с ConstraintLayout через XML-разметку](https://habrahabr.ru/company/touchinstinct/blog/326814/)
+ * [Предоставление ресурсов](https://developer.android.com/guide/topics/resources/providing-resources.html#AlternativeResources)
 
