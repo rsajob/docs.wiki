@@ -13,3 +13,8 @@ val wMode = MeasureSpec.getMode(widthMeasureSpec)
  * `AT_MOST` - измерься, но будь не больше `size` (сделайся минимально возможным, но не больше `size`)
  * `EXACTLY` - ты будешь занимать точно `size` места, попробуй уместись, если можешь растянись
  * `UNSPECIFIED` - бери сколько надо, не смотри на `size` (обычно `size` = 0)
+
+Ресурсы:
+ * (Работа с ConstraintLayout через XML-разметку)[https://habrahabr.ru/company/touchinstinct/blog/326814/]
+ * (Предоставление ресурсов)[https://developer.android.com/guide/topics/resources/providing-resources.html#AlternativeResources]
+
