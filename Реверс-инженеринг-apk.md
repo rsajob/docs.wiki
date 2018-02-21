@@ -12,7 +12,7 @@
 
 Декомпиляция:
 * `apktool d file.apk` - ресурсы, AndroidManifest.xml, smali
-* `d2j-dex2jar.sh file.apk` - `.class`
+* `d2j-dex2jar.sh file.apk` - Достаёт file-dex2jar.jar с файлами `*.class` внутри
 * `jd-cli app-dex2jar.jar -od decompiled` - Декомпилирует в папку decompiled
 * `java -jar jd-gui.jar file-dex2jar.jar` -> `Menu`->`Save All Sources` -> `file-dex2jar.jar.src.zip`
 
