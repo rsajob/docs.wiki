@@ -34,14 +34,14 @@ public final class MyAppGlideModule extends AppGlideModule {}
 
 Ещё есть [Non-View Targets](http://bumptech.github.io/glide/doc/getting-started.html#non-view-targets) - это по сути способ загрузить картинку при помощи Glide и сделать с ней чтото не помещая её в ImageView. Как вариант это может применяться когда нам надо загрузить кучу картинок в кэш предварительно.
 
-## Заменители (Placeholders)
+## Заменители [Placeholders](https://bumptech.github.io/glide/doc/placeholders.html#placeholders)
 
 Есть три типа:
 * placeholder
 * error
 * fallback
 
-### [Placeholder](https://bumptech.github.io/glide/doc/placeholders.html#placeholders)
+### Placeholder
 
 Логика следующая: `placeholder` показываются пока идёт процесс выполнения запроса. Если запрос выполнился успешно, то вместо `placeholder` покажется загружается картинка. Если картинка грузится из памяти, то `placeholder` не отображается. При ошибке загрузки, если `error placeholder` не задан то `placeholder` продолжает отображаться навсегда. Также если `url == null` и не задан не `error placeholder`, не `fallback placeholder`, то основной `placeholder` будет отображаться дальше.
 
