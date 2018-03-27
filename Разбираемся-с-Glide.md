@@ -40,6 +40,19 @@ public final class MyAppGlideModule extends AppGlideModule {}
 * error
 * fallback
 
+Логика следующая: Заменители показываются пока идёт процесс выполнения запроса. Когда запрос закончен успешно, вместо заменителя загружается картинка. Если картинка грузится из памяти то заменитель не отображается. при ошибке загрузки ресурса, если `error placeholder` не задан то `placeholder` продолжает отображаться навсегда. Также если `url == null` и не задан не `error placeholder` не `fallback placeholder` основной `placeholder` будет отображаться дальше.
 
+Примеры:
 
+```
+GlideApp.with(fragment)
+  .load(url)
+  .placeholder(R.drawable.placeholder)
+  .into(view);
+
+GlideApp.with(fragment)
+  .load(url)
+  .placeholder(new ColorDrawable(Color.BLACK))
+  .into(view);
+```
 
