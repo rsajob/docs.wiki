@@ -1,5 +1,7 @@
 Дока: https://bumptech.github.io/glide/
 
+## Выжимка из раздела [Getting Started](http://bumptech.github.io/glide/doc/getting-started.html)
+
 ### Загрузка и остановка:
 
 ```
@@ -24,8 +26,6 @@ Glide.with(fragment).clear(imageView);
 public final class MyAppGlideModule extends AppGlideModule {}
 ```
 и потом вместо `Glide.with()` использовать `GlideApp.with()`
-
-### Выжимка из раздела [Getting Started](http://bumptech.github.io/glide/doc/getting-started.html)
 
 Привязка загрузки идёт к `Target`, это то что в into(), например target тут это `holder.imageView`: ` Glide.with(fragment).load(url).into(holder.imageView);`
 
