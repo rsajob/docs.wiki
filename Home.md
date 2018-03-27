@@ -14,6 +14,9 @@
 * [Понимание onMeasure() и MeasureSpec AT_MOST EXACTLY UNSPECIFIED](https://github.com/rsajob/docs/wiki/android-onMeasure-MeasureSpec) (16.02.2018)
 * [Разбираемся с Glide](https://github.com/rsajob/docs/wiki/Разбираемся-с-Glide) (27.03.2018)
 
+### iOS
+* [Получить UDID на Linux без iTunes](https://github.com/rsajob/docs/wiki/Using-Linux-to-get-the-UDID-iPhone)
+
 ### Gradle
 * [Изучение](https://github.com/rsajob/docs/wiki/Gradle---ссылки-по-мере-изучения)
 
