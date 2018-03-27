@@ -33,6 +33,13 @@ public final class MyAppGlideModule extends AppGlideModule {}
 
 Ещё есть [Non-View Targets](http://bumptech.github.io/glide/doc/getting-started.html#non-view-targets) - это по сути способ загрузить картинку при помощи Glide и сделать с ней чтото не помещая её в ImageView. Как вариант это может применяться когда нам надо загрузить кучу картинок в кэш предварительно.
 
+### Заменители (Placeholders)
+
+Есть три типа:
+* placeholder
+* error
+* fallback
+
 
 
 
