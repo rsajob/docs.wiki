@@ -25,4 +25,14 @@ public final class MyAppGlideModule extends AppGlideModule {}
 ```
 и потом вместо `Glide.with()` использовать `GlideApp.with()`
 
+### Выжимка из раздела [Getting Started](http://bumptech.github.io/glide/doc/getting-started.html)
+
+Привязка загрузки идёт к `Target`, это то что в into(), например target тут это `holder.imageView`: ` Glide.with(fragment).load(url).into(holder.imageView);`
+
+Если мы переназначаем загрузку нового `url` на этот таргет, то старая загрузка автоматически отменяется. Единственно когда надо в ручную делать `clear(target)`, это если не нужно на пере используемом таргете (обычно в RecyclerView) заменить картинку на свою или явно остановить загрузку.
+
+Ещё есть [Non-View Targets](http://bumptech.github.io/glide/doc/getting-started.html#non-view-targets) - это по сути способ загрузить картинку при помощи Glide и сделать с ней чтото не помещая её в ImageView. Как вариант это может применяться когда нам надо загрузить кучу картинок в кэш предварительно.
+
+
+
 
