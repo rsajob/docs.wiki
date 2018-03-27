@@ -1,4 +1,5 @@
 Дока: https://bumptech.github.io/glide/
+По сути это вольный сжатый перевод официальной документации. Писал для себя, когда просто решил полностью разобраться с Glide.
 
 ## Выжимка из раздела [Getting Started](http://bumptech.github.io/glide/doc/getting-started.html)
 
@@ -15,7 +16,7 @@ Glide.with(fragment).clear(imageView);
 
 Но этого делать не обязательно, если в `Glide.with()` был передан правильный контекст. Glide следит за жизненным циклом и отменяет все загрузки когда fragment или activity уничтожаются. 
 
-### API
+### API и Generated API
 
 Все запросы к библиотеке идут через вызовы статического класс `Glide.`. Тут используется кодогенерация. можно расширять этот статический класс своими методами, [подробнее в доке](http://bumptech.github.io/glide/doc/generatedapi.html)
 
@@ -40,7 +41,9 @@ public final class MyAppGlideModule extends AppGlideModule {}
 * error
 * fallback
 
-Логика следующая: Заменители показываются пока идёт процесс выполнения запроса. Когда запрос закончен успешно, вместо заменителя загружается картинка. Если картинка грузится из памяти то заменитель не отображается. при ошибке загрузки ресурса, если `error placeholder` не задан то `placeholder` продолжает отображаться навсегда. Также если `url == null` и не задан не `error placeholder` не `fallback placeholder` основной `placeholder` будет отображаться дальше.
+### [Placeholder](https://bumptech.github.io/glide/doc/placeholders.html#placeholders)
+
+Логика следующая: `placeholder` показываются пока идёт процесс выполнения запроса. Если запрос выполнился успешно, то вместо `placeholder` покажется загружается картинка. Если картинка грузится из памяти, то `placeholder` не отображается. При ошибке загрузки, если `error placeholder` не задан то `placeholder` продолжает отображаться навсегда. Также если `url == null` и не задан не `error placeholder`, не `fallback placeholder`, то основной `placeholder` будет отображаться дальше.
 
 Примеры:
 
@@ -55,4 +58,13 @@ GlideApp.with(fragment)
   .placeholder(new ColorDrawable(Color.BLACK))
   .into(view);
 ```
+
+### Error 
+
+`error placeholder`  отображается если запрос не удался (какая-то ошибка). А также если `url == null` и `fallback placeholder` не задан, то также отобразится `error placeholder`
+
+### Fallback
+
+`fallback placeholder` отображается когда `url == null`. Обычно это нужно, чтобы показать пользователю отсутствие картинки в принципе. Например для объявления нет главной картинки и это не ошибка, поэтому показываем `fallback placeholder`.
+
 
