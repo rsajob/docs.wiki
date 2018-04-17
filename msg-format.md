@@ -1,4 +1,6 @@
-client:
+### Транспортный уровень
+
+From client to server:
 ```
 {
 "utid": "fe89fy4rbft7gbcctehdn38yxwhpl",
@@ -7,7 +9,7 @@ client:
 }
 ```
 
-Server:
+From server to client:
 ```
 {
 "time": 24545455252,
@@ -16,7 +18,7 @@ Server:
 }
 ```
 
-push:
+Push:
 ```
 {
   "aps": {
@@ -28,5 +30,20 @@ push:
   "gcm.message_id”: "0k1523968389751989%b9c27165b9c27165"
   "payload": "string"
   "payload_version": "1"
+}
+```
+
+## Уровень данных
+
+Payload version: 1
+
+Payload:
+```
+{
+"message":"техт"
+"type_id": 1,
+"sender_id": 1,
+"chat_id": 123,
+"is_forward": true
 }
 ```
