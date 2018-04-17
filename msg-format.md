@@ -40,10 +40,12 @@ Payload version: 1
 Payload:
 ```
 {
-"message":"техт"
-"type_id": 1,
 "sender_id": 1,
 "chat_id": 123,
 "is_forward": true
+"type_id": 1,
+"message":"техт"
 }
 ```
+От `type_id` зависит `message`
+
