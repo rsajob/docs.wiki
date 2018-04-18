@@ -44,7 +44,7 @@ Payload:
    "chat_id": 123,
    "is_forward": true
    "type_id": 1,
-   "message":"техт"
+   "message":"Привет, как дела?"
 }
 ```
 От `type_id` зависит `message`
