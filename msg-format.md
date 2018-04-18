@@ -3,18 +3,18 @@
 From client to server:
 ```
 {
-"utid": "fe89fy4rbft7gbcctehdn38yxwhpl",
-"payload": "string"
-"payload_version": "1"
+   "utid": "fe89fy4rbft7gbcctehdn38yxwhpl",
+   "payload": "string"
+   "payload_version": "1"
 }
 ```
 
 From server to client:
 ```
 {
-"time": 24545455252,
-"payload": "string"
-"payload_version": "1"
+   "time": 24545455252,
+   "payload": "string"
+   "payload_version": "1"
 }
 ```
 
@@ -40,11 +40,11 @@ Payload version: 1
 Payload:
 ```
 {
-"sender_id": 1,
-"chat_id": 123,
-"is_forward": true
-"type_id": 1,
-"message":"техт"
+   "sender_id": 1,
+   "chat_id": 123,
+   "is_forward": true
+   "type_id": 1,
+   "message":"техт"
 }
 ```
 От `type_id` зависит `message`
