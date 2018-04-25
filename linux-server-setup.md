@@ -1,0 +1,32 @@
+Первичная настройка linux-сервера на CentOS 7+ ([отсюда](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7))
+
+Добавление нового пользователя
+```bash
+# User
+adduser srv
+passwd srv
+gpasswd -a srv wheel
+
+# ssh keys
+ssh-copy-id srv@SERVER_IP
+```
+
+Установка Docker:
+```bash
+sudo yum check-update
+curl -fsSL https://get.docker.com/ | sh
+sudo systemctl start docker
+sudo systemctl status docker
+
+sudo usermod -aG docker $(whoami)
+```
+Дальше надо разлогиниться и зайти снова
+
+Проверка:
+```bash
+docker info
+docker run hello-world
+```
+
+Настройки файрвола посмотреть [тут](https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-centos-7-servers)
+
