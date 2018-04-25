@@ -6,7 +6,10 @@
 adduser srv
 passwd srv
 gpasswd -a srv wheel
+```
 
+Выйти с сервера и на локальной машине сделать:
+```
 # ssh keys
 ssh-copy-id srv@SERVER_IP
 ```
