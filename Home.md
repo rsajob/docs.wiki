@@ -14,7 +14,7 @@
 * [Kodein-шпаргалка](https://github.com/rsajob/docs/wiki/Kodein-шпаргалка) (30.01.2018)
 * [Понимание onMeasure() и MeasureSpec AT_MOST EXACTLY UNSPECIFIED](https://github.com/rsajob/docs/wiki/android-onMeasure-MeasureSpec) (16.02.2018)
 * [Разбираемся с Glide](https://github.com/rsajob/docs/wiki/Разбираемся-с-Glide) (27.03.2018)
-* [Мониторинг https трафика через Charles/Fiddler для Android и iOS](https://github.com/rsajob/docs/wiki/https-proxy-charles-android-ios)
+* [Мониторинг https трафика через Charles/Fiddler для Android и iOS](https://github.com/rsajob/docs/wiki/https-proxy-charles-android-ios) (07.05.2018)
 
 ### iOS
 * [Получить UDID на Linux без iTunes](https://github.com/rsajob/docs/wiki/Using-Linux-to-get-the-UDID-iPhone)
