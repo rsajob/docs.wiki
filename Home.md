@@ -15,7 +15,9 @@
 * [Понимание onMeasure() и MeasureSpec AT_MOST EXACTLY UNSPECIFIED](https://github.com/rsajob/docs/wiki/android-onMeasure-MeasureSpec) (16.02.2018)
 * [Разбираемся с Glide](https://github.com/rsajob/docs/wiki/Разбираемся-с-Glide) (27.03.2018)
 * [Мониторинг https трафика через Charles/Fiddler для Android и iOS](https://github.com/rsajob/docs/wiki/%D0%9C%D0%BE%D0%BD%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%BD%D0%B3-https-%D1%82%D1%80%D0%B0%D1%84%D0%B8%D0%BA%D0%B0-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-Charles-Fiddler-proxy-%D0%B4%D0%BB%D1%8F-Android-%D0%B8-iOS) (07.05.2018)
-* [AndroidArchitectureBook - отличный материал о чистой архитектуре для Android](https://github.com/AndroidArchitecture/AndroidArchitectureBook/blob/master/Intro.md)
+* [Переход на Kodein-5.0](https://github.com/rsajob/docs/wiki/Kodein-5.0) (02.06.2018)
+
+
 
 ### iOS
 * [Получить UDID на Linux без iTunes](https://github.com/rsajob/docs/wiki/Using-Linux-to-get-the-UDID-iPhone)
