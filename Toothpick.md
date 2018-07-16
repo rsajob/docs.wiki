@@ -39,6 +39,14 @@ class MyPresenter @Inject constructor( private val foo : Foo) {
 }
 ```
 
+### instancesInScope()
+```java
+bind(IFoo.class).to(Foo.class).instancesInScope()
+```
+
+смысл `instancesInScope()` в том, что Экземпляр Foo создасться только в одном скоупе. Если у нас есть два скоупа, `S1` и `S2` (`S1` родитель для `S2`) и в скоупе S1 уже был создан экземлпяр Foo, то 
+`Toothpick.inject(new A(), S2)` приведёт к тому, что `a.foo` будет тем же экземпляром что и в скоупе `S1`. Вобщем это 
+
 
 
 
