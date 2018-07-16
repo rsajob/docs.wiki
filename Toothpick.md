@@ -22,6 +22,23 @@ class Foo {
 //injecting an object in a scope
 Toothpick.inject(new Foo(), scope);
 ```
+======================
+
+### Получить текущий скоуп
+Можно заинжектить в класс сам скоуп. Это удобно когда например Presenter хочет сам закрыть скоуп в onDestroy() на не знает где взять его имя
+
+
+```kotlin
+class MyPresenter @Inject constructor( private val foo : Foo) {
+  @Inject scope: Scope;
+   
+  override fun onDestroy() {
+        super.onDestroy()
+        Toothpick.closeScope(scope.name)
+  }
+}
+```
+
 
 
 
