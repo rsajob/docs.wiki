@@ -40,19 +40,20 @@ class MyPresenter @Inject constructor( private val foo : Foo) {
 }
 ```
 
-### instancesInScope() vs singletonInScope()
+### instancesInScope() и singletonInScope()
 Официальная дока https://github.com/stephanenicolas/toothpick/wiki/Scoped-&-Unscoped-Bindings
-
 
 ```java
 bind(IFoo.class).to(Foo.class).instancesInScope()
+bind(IBar.class).to(Bar.class).singletonInScope()
+bind(Car.class).to(Bar.class)
 ```
 
-Смысл `instancesInScope()` и `singletonInScope()` в том, что экземпляр Foo создастся только в одном скоупе (там где его биндили), даже если инжектили дочерним скоупом. (`Toothpick.inject(new A(), S2)`)
+Смысл `xxxInScope()` в том, что экземпляр Foo создастся только в том скоупе где его биндили, даже если инжектили дочерним скоупом.
 
-Если у нас есть два скоупа, `S1` и `S2` (`S1` родитель для `S2`) и в скоупе S1 есть биндинг Foo помеченный как `instancesInScope()` или `singletonInScope()`, то `Toothpick.inject(new A(), S2)` приведёт к тому, что `a.foo` будет создан в скоупе `S1`. Если `instancesInScope()` не указать, то экземпляр `Foo` создасться в `S2`.
+Если у нас есть два скоупа, `S1->S2` (`S1` родитель для `S2`) и в S1 есть биндинг Foo помеченный как `xxxInScope()`, то `Toothpick.inject(new A(), S2)` приведёт к тому, что экземпляр `Foo` будет создан в скоупе `S1` а не в `S2`. Если бы `xxxInScope()` не был указать, то экземпляр `Foo` создался бы в `S2`.
 
-Отличие `instancesInScope()` ok `singletonInScope()` только в том, что при `singletonInScope()` экземпляр создаётся один раз и хранится в скоцпе и раздаётся при каждом инжекте один и тот же. А при `instancesInScope()` экземпляр создаётся новый при каждом инжекте. 
+Отличие `instancesInScope()` от `singletonInScope()` только в том, что при `singletonInScope()` экземпляр создаётся один раз и хранится в скоупе и раздаётся при каждом инжекте один и тот же. А при `instancesInScope()` экземпляр создаётся новый при каждом инжекте. 
 
 
 
