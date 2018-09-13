@@ -20,6 +20,7 @@ class Foo {
 }
 
 //injecting an object in a scope
+val scope = Toothpick.openScope("APP_SCOPE")
 Toothpick.inject(new Foo(), scope);
 ```
 ======================
