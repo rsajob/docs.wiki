@@ -67,4 +67,5 @@ GlideApp.with(fragment)
 
 `fallback placeholder` отображается когда `url == null`. Обычно это нужно, чтобы показать пользователю отсутствие картинки в принципе. Например для объявления нет главной картинки и это не ошибка, поэтому показываем `fallback placeholder`.
 
+![](https://i.stack.imgur.com/kuRBx.png)
 
