@@ -2,6 +2,7 @@
 
 
 * [Очистка Linux Mint](https://github.com/rsajob/docs/wiki/Очистка-Linux-Mint) (30.10.2018)
+* [Mindstorm EV3 Linux Kotlin](https://github.com/rsajob/docs/wiki/Mindstorm-EV3-Linux-Kotlin)
 
 ### Docker
 * [Настройка linux-сервера (CentOS) под Docker](https://github.com/rsajob/docs/wiki/linux-server-setup)
