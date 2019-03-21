@@ -1,5 +1,5 @@
 Стандартный виджет `Toolbar`:
-```
+```xml
 <androidx.appcompat.widget.Toolbar
     android:id="@+id/toolbar"
     android:layout_width="match_parent"
@@ -16,13 +16,13 @@
  * `subtitleTextColor`
 
 Cтиль по умолчанию берётся из атрибута темы `toolbarStyle`. Для темы `Theme.MaterialComponents.NoActionBar` выставлен стиль по умолчанию:
-```
+```xml
 <item name="toolbarStyle">@style/Widget.MaterialComponents.Toolbar</item>
 ```
 
 Стандартные стили:
 * `Widget.MaterialComponents.Toolbar`
-```
+```xml
 <style name="Widget.MaterialComponents.Toolbar" parent="Widget.AppCompat.Toolbar">
     <item name="titleTextAppearance">?attr/textAppearanceHeadline6</item>
     <item name="titleTextColor">?android:attr/textColorPrimary</item>
@@ -33,7 +33,7 @@ Cтиль по умолчанию берётся из атрибута темы 
 !!! Обратить внимание, используется `textAppearanceHeadline6` и `textAppearanceSubtitle1`
 
 * `Widget.MaterialComponents.Toolbar.Primary`
-```
+```xml
 <style name="Widget.MaterialComponents.Toolbar.Primary">
     <item name="android:background">?attr/colorPrimary</item>
     <item name="titleTextColor">?attr/colorOnPrimary</item>
@@ -41,7 +41,7 @@ Cтиль по умолчанию берётся из атрибута темы 
 </style>
 ```
 * `Widget.MaterialComponents.Toolbar.Surface`
-```
+```xml
 <style name="Widget.MaterialComponents.Toolbar.Surface">
     <item name="android:background">?attr/colorSurface</item>
     <item name="titleTextColor">?attr/colorOnSurfaceEmphasisHighType</item>
