@@ -22,6 +22,7 @@
 * [Переход на Kodein-5.0](https://github.com/rsajob/docs/wiki/Kodein-5.0) (02.06.2018)
 * [Переход на Toothpick](https://github.com/rsajob/docs/wiki/Toothpick) (16.07.2018)
 * [Про темы и стили в Android](https://github.com/rsajob/docs/wiki/%D0%A2%D0%B5%D0%BC%D1%8B-%D0%B8-%D1%81%D1%82%D0%B8%D0%BB%D0%B8-%D0%B2-Android) (03.03.2019)
+  * [Toolbar](https://github.com/rsajob/docs/wiki/Android-Theme-and-style---Toolbar)
 
 ### iOS
 * [Получить UDID на Linux без iTunes](https://github.com/rsajob/docs/wiki/Using-Linux-to-get-the-UDID-iPhone)
