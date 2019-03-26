@@ -24,6 +24,18 @@
 <!-- Цвет фона берётся из background темы - всегда тёмно серый  -->
 ```
 
+Чтобы назначить свой цвет фона для этих стилей нужно создать свой стиль и переопределить `android:background`
+
+```xml
+    <style name="Component.Snackbar" parent="Widget.MaterialComponents.Snackbar.FullWidth">
+        <item name="android:background">@color/red_dark</item>
+    </style>
+```
+
+В теме:
+```xml
+<item name="snackbarStyle">@style/Component.Snackbar</item>
+```
 
 ### Особенности Material Snackbar
 
