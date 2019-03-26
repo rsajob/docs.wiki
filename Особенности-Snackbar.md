@@ -31,7 +31,7 @@
    <item name="android:background">@color/red_dark</item>
 </style>
 ```
-Чтобы задать форму Snackbak, в качестве фона можно пердеать drawable
+Чтобы задать форму и цвет Snackbak, в качестве фона можно пердеать drawable
 
 ```xml
 <style name="Component.Snackbar" parent="Widget.MaterialComponents.Snackbar">
