@@ -1,4 +1,31 @@
-Особенности Material Snackbar
+### Кратко:
+
+Стиль `Widget.MaterialComponents.Snackbar` - в виде плавающей панели
+
+```xml
+<!-- Стиль по умолчанию -->
+<item name="snackbarStyle">@style/Widget.MaterialComponents.Snackbar</item>
+<!-- Цвет текста -->
+<item name="colorSurface">@color/white</item> 
+<!-- Цвет фона всплывающей панели -->
+<item name="colorOnSurface">@color/black</item>
+```
+**Важно** Если в `colorOnSurface` установить `color selector` то всё перестаёт работать, отборажается не тёмная, а светлая тема для Snackbar. Долго не мог понять откуда баг, потом установил в `colorOnSurface` одинарный цвет и всё заработало
+
+
+Стиль `Widget.MaterialComponents.Snackbar.FullWidth` - в виде выезжающей снизу плашки
+Стиль `Widget.Design.Snackbar` ведёт себя аналогично
+
+```xml
+<!-- Стиль по умолчанию -->
+<item name="snackbarStyle">@style/Widget.MaterialComponents.Snackbar</item>
+<!-- Цвет текста -->
+<item name="colorSurface">@color/white</item> 
+<!-- Цвет фона берётся из background темы - всегда тёмно серый  -->
+```
+
+
+### Особенности Material Snackbar
 
 Стандартные сили для Snackbar
 ```xml
