@@ -24,12 +24,34 @@
 <!-- Цвет фона берётся из background темы - всегда тёмно серый  -->
 ```
 
-Чтобы назначить свой цвет фона для этих стилей нужно создать свой стиль и переопределить `android:background`
+Чтобы назначить свой цвет фона нужно создать свой стиль и переопределить `android:background`
 
 ```xml
-    <style name="Component.Snackbar" parent="Widget.MaterialComponents.Snackbar.FullWidth">
-        <item name="android:background">@color/red_dark</item>
-    </style>
+<style name="Component.Snackbar" parent="Widget.MaterialComponents.Snackbar.FullWidth">
+   <item name="android:background">@color/red_dark</item>
+</style>
+```
+Чтобы задать форму Snackbak, в качестве фона можно пердеать drawable
+
+```xml
+<style name="Component.Snackbar" parent="Widget.MaterialComponents.Snackbar">
+  <item name="android:background">@drawable/snackbar</item>
+</style>
+```
+
+Файл `drawable/snackbar.xml`
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+       android:shape="rectangle" >
+
+    <gradient
+            android:angle="0"
+            android:centerColor="#47CFB8"
+            android:endColor="#000000"
+            android:startColor="#000000" />
+    <corners android:radius="10.0dip" />
+</shape>
 ```
 
 В теме:
