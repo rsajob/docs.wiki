@@ -24,6 +24,9 @@
   * [Toolbar](https://github.com/rsajob/docs/wiki/Android-Theme-and-style---Toolbar)
   * [Цвета и атрибуты Material Compoments](https://github.com/rsajob/docs/wiki/%D0%A6%D0%B2%D0%B5%D1%82%D0%B0-%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D1%8B-Material-Compoments)
   * [Особенности Snackbar](https://github.com/rsajob/docs/wiki/%D0%9E%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-Snackbar)
+ * [Интеграция c Google Play Services (для Google Maps, Firebase и так далее)](https://github.com/rsajob/docs/wiki/%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-c-Google-Play-Services-(Map,-Firebase-%D0%B8-%D1%82%D0%B0%D0%BA-%D0%B4%D0%B0%D0%BB%D0%B5%D0%B5))
+
+
 ### iOS
 * [Получить UDID на Linux без iTunes](https://github.com/rsajob/docs/wiki/Using-Linux-to-get-the-UDID-iPhone)
 
