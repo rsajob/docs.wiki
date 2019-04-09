@@ -11,6 +11,10 @@ git push -u origin feature # -u - привязать локальную ветк
 ```
 ##### Cвязать существующую локальную ветку с существующей удаленной:
 ```
+git branch -u upstream/feature feature
+```
+или
+```
 git branch --set-upstream feature origin/feature
 ```
 
