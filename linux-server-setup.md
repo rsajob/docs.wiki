@@ -1,5 +1,21 @@
 Первичная настройка linux-сервера на CentOS 7+ ([отсюда](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7))
 
+## Обновления ядра CentOS
+По умолчанию в CentOS-7 стоит ядро 3.10б надо обновить до 4.x
+
+https://www.cyberciti.biz/faq/how-to-install-latest-kernel-on-centos-linux-7-using-yum-command/
+
+```
+wget https://www.elrepo.org/RPM-GPG-KEY-elrepo.org
+gpg --quiet --with-fingerprint RPM-GPG-KEY-elrepo.org
+sudo rpm --import RPM-GPG-KEY-elrepo.org
+yum install https://www.elrepo.org/elrepo-release-7.0-4.el7.elrepo.noarch.rpm (external link)
+yum list available --disablerepo='*' --enablerepo=elrepo-kernel
+yum --disablerepo='*' --enablerepo=elrepo-kernel install kernel-lt
+reboot
+```
+
+
 Добавление нового пользователя
 ```bash
 # User
@@ -51,3 +67,5 @@ uname -r
 --help                   display this help and exit
 --version                output version information and exit
 ```
+
+
