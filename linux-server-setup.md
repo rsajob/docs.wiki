@@ -1,7 +1,7 @@
 Первичная настройка linux-сервера на CentOS 7+ ([отсюда](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7))
 
 ## Обновления ядра CentOS
-По умолчанию в CentOS-7 стоит ядро 3.10б надо обновить до 4.x
+По умолчанию в CentOS 7 стоит ядро 3.10, надо обновить до 4.x
 
 https://www.cyberciti.biz/faq/how-to-install-latest-kernel-on-centos-linux-7-using-yum-command/
 
