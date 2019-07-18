@@ -15,6 +15,8 @@ yum --disablerepo='*' --enablerepo=elrepo-kernel install kernel-lt
 ```
 Далее нужно установить загрузку по умолчанию
 ```
+grep '^menuentry' /boot/grub2/grub.cfg
+## Выбираем нужный и стачим значнеие
 grub2-reboot 0
 reboot
 ```
