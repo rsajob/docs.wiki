@@ -12,9 +12,18 @@ sudo rpm --import RPM-GPG-KEY-elrepo.org
 yum install https://www.elrepo.org/elrepo-release-7.0-4.el7.elrepo.noarch.rpm (external link)
 yum list available --disablerepo='*' --enablerepo=elrepo-kernel
 yum --disablerepo='*' --enablerepo=elrepo-kernel install kernel-lt
+```
+Далее нужно установить загрузку по умолчанию
+```
+grub2-reboot 0
 reboot
 ```
 
+Проверка
+```
+uname -sr
+Linux 4.4.185-1.el7.elrepo.x86_64
+```
 
 Добавление нового пользователя
 ```bash
