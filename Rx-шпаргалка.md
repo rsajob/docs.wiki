@@ -3,3 +3,5 @@
 * [Совмещение Observables](http://dukhovich.by/rxswift/combining-observables/) - Правде там на Swift, но сути не меняет.
 
 Также у этого автора есть много других полезных статей про Rx http://dukhovich.by/
+
+Ещё есть очень хорошая статья на хабре [RxSwift шпаргалка по операторам (+ PDF)](https://habr.com/ru/post/281292/)
