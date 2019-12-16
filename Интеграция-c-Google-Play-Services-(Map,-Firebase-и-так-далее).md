@@ -2,8 +2,14 @@
 
 1. Идём в https://console.firebase.google.com
 2. Добавиляем там новый проект
-3. Добавиляем в этот проект приложения (для разных сборок, debug, staging, release)
+3. Добавиляем в этот проект приложения (для разных сборок, debug, staging, release).
+keypass android`
 4. Скачиваем единый файл google-services.json и ложим его в `myproject/app/google-services.json`
+
+#### Добыть отпечаток ключа так 
+```
+keytool -list -v -keystore debug.jks -alias AndroidDebugKey -storepass android -keypass android
+```
 
 ### Gogole Maps и API Key
 
