@@ -64,7 +64,7 @@ Charles (платный $57) и Fiddler(бесплатный) - это инст�
  android:networkSecurityConfig="@xml/network_security_config">
 ```
 
-В `res/xml/networkSecurityConfig.xml` добавляем
+В `res/xml/network_security_config.xml` добавляем
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <network-security-config>
