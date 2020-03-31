@@ -22,3 +22,5 @@ xkb_keycodes {
 ```
 setxkbmap -print | sed -e '/xkb_keycodes/s/"[[:space:]]/+local&/' | xkbcomp -I${HOME}/.xkb - $DISPLAY
 ```
+
+https://unix.stackexchange.com/questions/188164/override-a-few-keycodes-with-xkb
