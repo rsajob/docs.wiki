@@ -3,7 +3,7 @@
 
 * [Очистка Linux Mint](https://github.com/rsajob/docs/wiki/Очистка-Linux-Mint) (30.10.2018)
 * [Mindstorm EV3 Linux Kotlin](https://github.com/rsajob/docs/wiki/Mindstorm-EV3-Linux-Kotlin)
-
+* [Переназначение клавишь при помощи xkb](https://github.com/rsajob/docs/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D0%B2%D0%B8%D1%88%D1%8C-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-xkb)
 ### Docker
 * [Настройка linux-сервера (CentOS) под Docker](https://github.com/rsajob/docs/wiki/linux-server-setup)
 * [Docker на Windows через Docker ToolBox](https://github.com/rsajob/docs/wiki/Docker-%D0%BD%D0%B0-Windows-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-Docker-ToolBox)
