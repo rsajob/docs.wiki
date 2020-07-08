@@ -7,6 +7,7 @@
 ### Docker
 * [Настройка linux-сервера (CentOS) под Docker](https://github.com/rsajob/docs/wiki/linux-server-setup)
 * [Docker на Windows через Docker ToolBox](https://github.com/rsajob/docs/wiki/Docker-%D0%BD%D0%B0-Windows-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-Docker-ToolBox)
+* [Подключение AirPods Pro к Linux](https://github.com/rsajob/docs/wiki/Connect-Airpods-Pro-and-linux)
 
 ### Android
 * [Упровеление проектом из коммандной строки](/rsajob/docs/wiki/Упровеление-проектом-из-коммандной-строки)
