@@ -2,7 +2,7 @@
 
 Когда подключено по USB:
 ```
-adb tcpip 5555. 
+adb tcpip 5555 
 # отключить кабель USB, посмотреть IP в Settings > About Phone > Status. 
 adb connect 192.168.x.x
 ```
