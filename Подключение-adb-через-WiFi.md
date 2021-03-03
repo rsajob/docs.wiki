@@ -3,12 +3,12 @@
 Когда подключено по USB:
 ```
 adb tcpip 5555. 
-# Отключить кабель USB, посмотреть IP в Settings > About Phone > Status. 
+# отключить кабель USB, посмотреть IP в Settings > About Phone > Status. 
 adb connect 192.168.x.x
 ```
 
 
-Переключить обратно на USB:
+### Переключить обратно на USB:
 
 ```
 adb disconnect 192.168.1.111:5555
