@@ -31,11 +31,13 @@
  * [Локализация (20.11.2019)](https://github.com/rsajob/docs/wiki/Android-Localization)
  * [Rx-шпаргалка (15.12.2019)](https://github.com/rsajob/docs/wiki/Rx-%D1%88%D0%BF%D0%B0%D1%80%D0%B3%D0%B0%D0%BB%D0%BA%D0%B0)
  * [Изучение MotionLayout (12.12.2020) ](https://github.com/rsajob/docs/wiki/%D0%98%D0%B7%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-MotionLayout)
+ * [Установка Java JDK/SDK разных версий для Android (05.07.2021)](https://github.com/rsajob/docs/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-Java-JDK-SDK-%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D1%85-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B9-%D0%B4%D0%BB%D1%8F-Android)
+
 ### iOS
  * [Получить UDID на Linux без iTunes](https://github.com/rsajob/docs/wiki/Using-Linux-to-get-the-UDID-iPhone)
- * [Установка Java JDK/SDK разных версий для Android (05.07.2021)](https://github.com/rsajob/docs/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-Java-JDK-SDK-%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D1%85-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B9-%D0%B4%D0%BB%D1%8F-Android)
+
 ### Gradle
-* [Изучение](https://github.com/rsajob/docs/wiki/Gradle---ссылки-по-мере-изучения)
+ * [Изучение](https://github.com/rsajob/docs/wiki/Gradle---ссылки-по-мере-изучения)
 
 ### PHP Composer
 * [Composer — советы и хитрости](http://freelancer.dn.ua/blog/composer-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%8B-%D0%B8-%D1%85%D0%B8%D1%82%D1%80%D0%BE%D1%81%D1%82%D0%B8/)
