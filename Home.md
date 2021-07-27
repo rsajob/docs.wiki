@@ -63,6 +63,7 @@
 * [Полезные ссылки по Git](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Полезные-ссылки-по-Git)
 * [Установка последний версии Git на CentOs](https://github.com/rsajob/docs/wiki/Установка-последний-версии-Git-на-CentOs)
 * [git pull с отменой текущих изменений (обновление на сервере)](https://github.com/rsajob/docs/wiki/%5Bgit%5D-git-pull-с-отменой-текущих-изменений-(обновление-на-сервере))
+* [Переписываем историю в дулаённой ветке `git push --force`](https://github.com/rsajob/docs/wiki/git-push-force)
 
 ### Вопрос-ответ Windows
 * [Как удалать сервис в Windows?](https://github.com/rsajob/docs/wiki/Как-удалать-сервис-в-Windows%3F)
