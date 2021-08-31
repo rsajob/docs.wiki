@@ -4,7 +4,7 @@ Charles (платный $57) и Fiddler(бесплатный) - это инст�
 
 О том, что может Charles статься на [хабре](https://habr.com/company/redmadrobot/blog/269109/)
 
-# Особенности под Linux c монитором HiDPI
+## Особенности под Linux c монитором HiDPI
 По умолчанию charles запускается в LowDPI и всё очень мелко. Нужно выставить правильный sclae factor для java
 ```bash
 /usr/bin/gsettings set org.gnome.desktop.interface scaling-factor 2
