@@ -4,7 +4,17 @@ Charles (платный $57) и Fiddler(бесплатный) - это инст�
 
 О том, что может Charles статься на [хабре](https://habr.com/company/redmadrobot/blog/269109/)
 
-## Особенности под Linux c монитором HiDPI
+## Установка и особенности под Linux c монитором HiDPI
+
+```bash
+wget -q -O - https://www.charlesproxy.com/packages/apt/PublicKey | sudo apt-key add -
+sudo sh -c 'echo deb https://www.charlesproxy.com/packages/apt/ charles-proxy main > /etc/apt/sources.list.d/charles.list'
+sudo apt-get update
+sudo apt-get install charles-proxy
+```
+
+[Установка на оффициальном сайте](https://www.charlesproxy.com/documentation/installation/apt-repository/)
+
 По умолчанию charles запускается в LowDPI и всё очень мелко. Нужно выставить правильный sclae factor для java
 ```bash
 /usr/bin/gsettings set org.gnome.desktop.interface scaling-factor 2
