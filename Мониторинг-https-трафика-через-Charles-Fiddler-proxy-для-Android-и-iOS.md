@@ -15,6 +15,7 @@ Charles (платный $57) и Fiddler(бесплатный) - это инст�
 # HiDPI
 GDK_SCALE=2
 ```
+[Решение с форума www.linux.org.ru](https://www.linux.org.ru/forum/desktop/15751932)
 
 ### Задача
 Хочу смотреть http/https трафик c мобильных приложений установленных на своём телефона
