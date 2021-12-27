@@ -38,7 +38,7 @@ GDK_SCALE=2
 
 Общий принцип - чтобы Charles/Fiddler смог смотреть https трафик, он его дешефрует у себя, затем опять шифрует и отдаёт клиенту, подменяя сертификат. Чтобы клиент принял этот сетрификат требуется на устройство добавить корневой сертификат Charles. Не все приложения позволят такое провернуть, в некоторых, особенно в тех которые связаны c деньгами, есть защита от этого, называется ssl-pining
 
-#### Настройка Charles
+### Настройка Charles
 `Proxy -> Proxy Settings` : Включаем HTTP и Socks Proxy
 
 `Proxy -> SSL Proxying Settings` : Enable SSL Proxying и Добавляем одно правило c пустыми параметрами (значит смотреть всё)
@@ -47,7 +47,7 @@ GDK_SCALE=2
 
 `Help -> SSL Proxying` : тут смотрим подсказки как установить сертификат на разные клиенту
 
-#### iOS
+### iOS
 Я настраивал на iOS 10.3
 Заходим в настройки WiFi, для нужной сети жмём `i` -> внизу ищем HTTP Прокси
 
@@ -64,8 +64,24 @@ GDK_SCALE=2
 
 Профит! Тепеьр можно смотреть https трафик
 
-#### Android
-Я настраивал на Android 7.0 Тут сложнее. 
+### Android
+Настройка на Android 11
+Идём в WiFi сети, долго жмём по нужной сети, выбираем пункт меню `Изменить сеть`. Аналогично iOS настраиваем прокси.
+Тут сертификат нужно устанавливать в ручную серез настройки. 
+В браузере заходим на http://chls.pro/ssl, сертификат скачивается в папку Downloads. Открыть, то напишет что чтото типа "Can't install CA certificates". Его нужно установить вручную из настроек. 
+
+Open Device settings
+Go to 'Security'
+Go to 'Encryption & Credentials'
+Go to 'Install from storage' or 'Install a certificate' (depend on devices)
+Select 'CA Certificate' from the list of types available
+Accept a warning alert.
+Browse to the certificate file on the device and open it
+Confirm the certificate install
+
+https://stackoverflow.com/questions/61386312/cant-install-ca-certificate-on-android-11
+
+На Android 7.0. 
 Идём в WiFi сети, долго жмём по нужной сети, выбираем пункт меню `Изменить сеть`. Аналогично iOS настраиваем прокси. Далее также идём в браузере по адресу http://chls.pro/ssl, скачиваем и устанавливаем сертификат. При установке появится диалог "Укажите имя сертификата", туда можно вписать что угодно. Там есть поле `Использовать регистр. Данных:` `VPN и приложения` и `WiFi` - выбираем первое (`VPN и приложения`). 
 
 Сертификаты можно посмотреть и удалить в `Настройик -> Безопастность -> Управление сертификатами`
