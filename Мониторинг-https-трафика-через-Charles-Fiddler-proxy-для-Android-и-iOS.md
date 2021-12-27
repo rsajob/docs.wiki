@@ -65,21 +65,30 @@ GDK_SCALE=2
 Профит! Тепеьр можно смотреть https трафик
 
 ### Android
-Настройка на Android 11
+#### Настройка на Android 11
 Идём в WiFi сети, долго жмём по нужной сети, выбираем пункт меню `Изменить сеть`. Аналогично iOS настраиваем прокси.
+
 Тут сертификат нужно устанавливать в ручную серез настройки. 
+
 В браузере заходим на http://chls.pro/ssl, сертификат скачивается в папку Downloads. Открыть, то напишет что чтото типа "Can't install CA certificates". Его нужно установить вручную из настроек. 
 
 Open Device settings
+
 Go to 'Security'
+
 Go to 'Encryption & Credentials'
+
 Go to 'Install from storage' or 'Install a certificate' (depend on devices)
+
 Select 'CA Certificate' from the list of types available
+
 Accept a warning alert.
+
 Browse to the certificate file on the device and open it
+
 Confirm the certificate install
 
-https://stackoverflow.com/questions/61386312/cant-install-ca-certificate-on-android-11
+Подробнее: https://stackoverflow.com/questions/61386312/cant-install-ca-certificate-on-android-11
 
 На Android 7.0. 
 Идём в WiFi сети, долго жмём по нужной сети, выбираем пункт меню `Изменить сеть`. Аналогично iOS настраиваем прокси. Далее также идём в браузере по адресу http://chls.pro/ssl, скачиваем и устанавливаем сертификат. При установке появится диалог "Укажите имя сертификата", туда можно вписать что угодно. Там есть поле `Использовать регистр. Данных:` `VPN и приложения` и `WiFi` - выбираем первое (`VPN и приложения`). 
