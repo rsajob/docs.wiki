@@ -61,7 +61,6 @@
 * [Работа с удалёнными репозиоториями](https://github.com/rsajob/docs/wiki/Работа-с-удалёнными-репозиоториями)
 * [Коммиты](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Коммиты)
 * [Полезные ссылки по Git](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Полезные-ссылки-по-Git)
-* [Установка последний версии Git на CentOs](https://github.com/rsajob/docs/wiki/Установка-последний-версии-Git-на-CentOs)
 * [git pull с отменой текущих изменений (обновление на сервере)](https://github.com/rsajob/docs/wiki/%5Bgit%5D-git-pull-с-отменой-текущих-изменений-(обновление-на-сервере))
 * [Переписываем историю в дулаённой ветке `git push --force`](https://github.com/rsajob/docs/wiki/git-push-force)
 * [Изменить дату коммита](https://github.com/rsajob/docs/wiki/%5Bgit%5D-%D0%98%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D1%82%D1%8B-%D0%BA%D0%BE%D0%BC%D0%BC%D0%B8%D1%82%D0%B0)
