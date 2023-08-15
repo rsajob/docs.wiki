@@ -5,6 +5,9 @@ AuthorDate: Mon Aug 10 10:33:04 2023 +0000
 CommitDate: Mon Aug 13 11:20:09 2023 +0000
 ```
 
+`CommitDate` - меняется при ребейзе. 
+`AuthorDate` - выставляется при первом коммите.
+
 Посмотреть можно командой
 ```
 git show --pretty=fuller 
